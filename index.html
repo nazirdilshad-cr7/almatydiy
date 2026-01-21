@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5-Day Almaty Trip Itinerary</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+            margin-bottom: 5px;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+            margin-right: 5px;
+        }
+        
+        .toc {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .toc h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .toc-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .toc-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h2 {
+            color: #2a5298;
+            margin-bottom: 20px;
+            font-size: 2em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin: 20px 0 15px 0;
+            font-size: 1.4em;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .image-card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .image-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .image-caption {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px;
+            font-weight: bold;
+            text-align: center;
+            font-size: 0.95em;
+        }
+        
+        .day-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #667eea;
+        }
+        
+        .day-title {
+            font-size: 1.8em;
+            color: #2a5298;
+            margin-bottom: 15px;
+        }
+        
+        .schedule {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #764ba2;
+        }
+        
+        .schedule-item {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+        
+        .time {
+            font-weight: bold;
+            color: #667eea;
+            min-width: 80px;
+        }
+        
+        .activity {
+            flex: 1;
+            margin-left: 15px;
+        }
+        
+        .expense-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #ff6b6b;
+        }
+        
+        .expense-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        .expense-item:last-child {
+            border-bottom: none;
+        }
+        
+        .expense-total {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #d63031;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 2px solid #ff6b6b;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 25px;
+        }
+        
+        li {
+            margin: 10px 0;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #fff5ba 0%, #ffd89b 100%);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #f39c12;
+            margin: 15px 0;
+        }
+        
+        .tip {
+            background: linear-gradient(120deg, #d4fc79 0%, #96e6a1 100%);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #27ae60;
+            margin: 15px 0;
+            font-weight: 500;
+        }
+        
+        .warning {
+            background: linear-gradient(120deg, #fa709a 0%, #fee140 100%);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #e74c3c;
+            margin: 15px 0;
+            font-weight: 500;
+        }
+        
+        .link-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 15px;
+            margin: 5px 5px 5px 0;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: transform 0.2s;
+            font-size: 0.9em;
+        }
+        
+        .link-button:hover {
+            transform: scale(1.05);
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+        
+        .footer-text {
+            margin: 10px 0;
+        }
+        
+        .instagram {
+            font-size: 1.2em;
+            color: #e1306c;
+        }
+        
+        .budget-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .budget-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .budget-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+        
+        .budget-amount {
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+        
+        .rating {
+            color: #f39c12;
+            font-size: 1.3em;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .toc-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .image-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+        @media print {
+    body {
+        background: white !important;
+        color: black;
+    }
+
+    header {
+        page-break-after: always;
+        box-shadow: none;
+    }
+
+    .toc {
+        page-break-after: always;
+        box-shadow: none;
+    }
+
+    section {
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+
+    .image-card:hover,
+    .toc-item:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+
+    footer {
+        box-shadow: none;
+        page-break-before: always;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="subtitle"><span class="emoji">🏔️</span>EXPLORE KAZAKHSTAN</div>
+            <h1>5-Day Almaty Adventure</h1>
+            <div class="subtitle"><span class="emoji">✈️</span>Your Complete Travel Guide</div>
+        </header>
+        
+    <section class="toc">
+        <h2><span class="emoji">📋</span>Quick Navigation</h2>
+        <div class="toc-grid">
+            <a href="#flights-visa" class="toc-item">🛫 Flights & Visa</a>
+            <a href="#money-currency" class="toc-item">💰 Money & Currency</a>
+            <a href="#weather-packing" class="toc-item">🧥 Weather & Packing</a>
+            <a href="#accommodation" class="toc-item">🏨 Accommodation</a>
+            <a href="#day-by-day" class="toc-item">📅 Day-by-Day</a>
+            <a href="#expenses" class="toc-item">💳 Expenses</a>
+            <a href="#food-dining" class="toc-item">🍽️ Food & Dining</a>
+            <a href="#getting-around" class="toc-item">🚕 Getting Around</a>
+        </div>
+    </section>
+    
+        
+        <section>
+            <h2><span class="emoji">🌟</span>Overview</h2>
+            <p>I have been to Kazakhstan multiple times and have carefully curated all the necessary information you need to plan your Almaty trip.</p>
+            <p style="margin-top: 15px;"><strong>Almaty, Kazakhstan's largest city and former capital, blends vibrant urban energy with stunning Tian Shan mountain views.</strong> This 5-day itinerary balances city exploration, local culture, mountain activities, and natural wonders at a budget-friendly pace. Perfect for groups flying in from Delhi or Mumbai, this trip covers the essentials without rushing.</p>
+            
+            <div class="image-gallery">
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1763640495/search_images/e242737ec149872edc119fe9768d4b5703609a05.jpg" alt="Zenkov Cathedral">
+                    <div class="image-caption">🏛️ Zenkov Cathedral</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1768982766/search_images/4c3e273ef99067cae71cf3365a473f7f7561eed0.jpg" alt="Kok-Tobe Views">
+                    <div class="image-caption">🏙️ Kok-Tobe City Views</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="flights-visa">
+            <h2><span class="emoji">🛫</span>Transportation (Flights & Visa)</h2>
+            <h3>Finding Flights</h3>
+            <p>Use <strong>Skyscanner app</strong> to find the best flight deals.</p>
+            <p>Fly from Delhi to Almaty on Air Astana or other carriers with flights taking approximately <strong>3.5 hours</strong>. Direct flights cost starting from <strong>₹13,000 one-way</strong> (January 2026 pricing).</p>
+            
+            <h3>Visa Requirements</h3>
+            <div class="tip">
+                ✅ Indian passport holders enjoy visa-free entry to Kazakhstan for up to 14 days for tourism. Ensure your passport has at least 6 months validity and carry proof of return ticket and accommodation.
+            </div>
+            
+            <p><strong>Pro Tip:</strong> Book flights in advance for better rates. Early morning departures maximize your first day in Almaty.</p>
+        </section>
+        
+        <section id="money-currency">
+            <h2><span class="emoji">💰</span>Currency & Money</h2>
+            
+            <h3>Exchange Rate</h3>
+            <div class="highlight">
+                <strong>The currency in Kazakhstan is Kazakh Tenge (KZT)</strong><br>
+                Current exchange rate: <strong>1 INR = 5.6 KZT</strong>
+            </div>
+            
+            <h3>Getting Cash: Best Options</h3>
+            
+            <div class="expense-box">
+                <strong>💳 Option 1: Zero Forex ATM Cards (Recommended)</strong><br><br>
+                <strong>Niyo DCB Debit Card</strong> - Withdraw sufficient cash at Almaty airport. Niyo charges only ₹500 per transaction (refunded as coins), so you pay just ₹500 extra at exact exchange value.
+                <div style="margin-top: 10px;">
+                    <a href="https://goniyo.onelink.me/zKhp/5kci0yas" class="link-button">📱 Get Niyo Card</a>
+                    <a href="https://youtube.com/shorts/9wKVkrGQoxY?si=sCaspp1NPOgFcDws" class="link-button">📺 How to Use</a>
+                </div>
+            </div>
+            
+            <div class="expense-box">
+                <strong>💳 Option 2: Zero Forex Credit Cards</strong><br><br>
+                <strong>Scapia Federal Credit Card</strong> - Use for contactless payments at retailers and restaurants. Get ₹1,000 coins bonus with referral.
+                <div style="margin-top: 10px;">
+                    <a href="https://apply.scapia.cards/landing_page?referral_code=gj1n4i" class="link-button">💳 Apply Scapia</a>
+                </div>
+            </div>
+            
+            <h3>Payment & Tipping</h3>
+            <ul>
+                <li>Major credit cards (Visa, MasterCard) accepted at hotels, restaurants, and larger shops</li>
+                <li>Local bazaars and street vendors prefer cash</li>
+                <li>Carry a mix of cash and credit cards for flexibility</li>
+                <li>Tipping is not mandatory but appreciated (5-10% at restaurants is standard)</li>
+            </ul>
+        </section>
+        
+        <section id="weather-packing">
+            <h2><span class="emoji">🧥</span>Weather & Packing</h2>
+            
+            <h3>Climate Overview</h3>
+            <div class="highlight">
+                <strong>Almaty experiences very cold winters (December-February: -5 to -20°C)</strong><br>
+                Mild summers (June-August: 18-28°C). January 2026 will be winter, so pack accordingly!
+            </div>
+            
+            <h3>Winter Packing Essentials</h3>
+            <ul>
+                <li>🧤 Thermal underwear</li>
+                <li>🧥 Warm jacket</li>
+                <li>🧤 Gloves</li>
+                <li>🎩 Wool hat</li>
+                <li>🧣 Scarf</li>
+                <li>🧦 Warm socks</li>
+                <li>👢 Sturdy waterproof boots</li>
+            </ul>
+            
+            <div class="tip">
+                💡 Layers are crucial as indoor heating is strong but outdoor mountain areas are freezing.
+            </div>
+            
+            <h3>General Packing</h3>
+            <ul>
+                <li>Small backpack for day trips</li>
+                <li>Reusable water bottle</li>
+                <li>Basic medications (paracetamol, digestive tablets, band-aids)</li>
+            </ul>
+        </section>
+        
+        <section id="accommodation">
+            <h2><span class="emoji">🏨</span>Accommodation</h2>
+            <p>Hotels in Almaty are expensive, so budget travelers should opt for hostels or Airbnb. <strong>Airbnbs are particularly nice and economical.</strong> For groups of 3-4, expect <strong>₹1,000 per night per person.</strong></p>
+            
+            <h3>Budget-Friendly Airbnbs (Prime Locations)</h3>
+            <div style="background: #f0f4ff; padding: 15px; border-radius: 8px; margin: 15px 0;">
+                <a href="https://www.airbnb.co.uk/rooms/462585?viralityEntryPoint=1&s=76" class="link-button">🏠 Option 1</a>
+                <a href="https://www.airbnb.co.uk/rooms/898162434722134922?viralityEntryPoint=1&s=76" class="link-button">🏠 Option 2</a>
+                <a href="https://www.airbnb.co.uk/rooms/1327337413768117716?viralityEntryPoint=1&s=76" class="link-button">🏠 Option 3</a>
+                <a href="https://www.airbnb.co.uk/rooms/573653644617456696?viralityEntryPoint=1&s=76" class="link-button">🏠 Option 4</a>
+                <a href="https://www.airbnb.co.uk/rooms/840335014772992077?viralityEntryPoint=1&s=76" class="link-button">🏠 Option 5</a>
+            </div>
+            
+            <h3>Personally Recommended Stays</h3>
+            <div style="background: #fff5ba; padding: 15px; border-radius: 8px; border-left: 4px solid #f39c12; margin: 15px 0;">
+                <strong>⭐ For 3 Adults:</strong>
+                <div style="margin-top: 10px;">
+                    <a href="https://www.airbnb.co.uk/rooms/973461428690582381?viralityEntryPoint=1&s=76" class="link-button">🏠 Stay 1</a>
+                    <a href="https://www.airbnb.co.uk/rooms/1302918638960749253?viralityEntryPoint=1&s=76" class="link-button">🏠 Stay 2</a>
+                </div>
+            </div>
+            
+            <div style="background: #d4fc79; padding: 15px; border-radius: 8px; border-left: 4px solid #27ae60; margin: 15px 0;">
+                <strong>⭐ For 5-6 Adults (Compact but Budget-Friendly):</strong>
+                <div style="margin-top: 10px;">
+                    <a href="https://www.airbnb.co.uk/rooms/919303859443375205?viralityEntryPoint=1&s=76" class="link-button">🏠 Premium Stay</a>
+                </div>
+            </div>
+            
+            <div style="background: #ffecd2; padding: 15px; border-radius: 8px; border-left: 4px solid #ff6b6b; margin: 15px 0;">
+                <strong>🌟 For 7 Adults (Premium Experience):</strong>
+                <div style="margin-top: 10px;">
+                    <a href="https://www.airbnb.co.uk/rooms/981032833118309701?viralityEntryPoint=1&s=76" class="link-button">🏠 Luxury Stay</a>
+                </div>
+                <p style="margin-top: 10px; font-size: 0.9em;">Featured on Instagram: <strong>@nazirrdilshad</strong></p>
+            </div>
+        </section>
+        
+        <section id="day-by-day">
+            <h2><span class="emoji">📅</span>Day-by-Day Itinerary</h2>
+            
+            <div class="day-section">
+                <div class="day-title">Day 1: Arrival and City Intro 🌅</div>
+                <p><strong>Take Day 1 easy.</strong> Your flight may arrive in the morning or evening.</p>
+                
+                <h3>Itinerary</h3>
+                <div class="schedule">
+                    <div class="schedule-item">
+                        <span class="time">Morning</span>
+                        <span class="activity">Arrive at Almaty International Airport (ALA), collect baggage</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Afternoon</span>
+                        <span class="activity">Book Yandex Go taxi to central accommodation (₹360-535). Check-in & rest 1-2 hours</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Midday</span>
+                        <span class="activity">Walk/ride to Arbat Street, grab lunch, sample local snacks</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Evening</span>
+                        <span class="activity">Light dinner at nearby cafe (₹400), rest early to adjust to local time</span>
+                    </div>
+                </div>
+                
+                <h3>Day 1 Expenses</h3>
+                <div class="expense-box">
+                    <div class="expense-item">
+                        <span>Accommodation (1 night)</span>
+                        <span><strong>₹1,000-1,250</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Taxi (Airport to Hotel)</span>
+                        <span><strong>₹360-535</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Meals</span>
+                        <span><strong>₹700-800</strong></span>
+                    </div>
+                    <div class="expense-total">
+                        💰 Subtotal: ₹2,060-2,585
+                    </div>
+                </div>
+            </div>
+            
+            <div class="day-section">
+                <div class="day-title">Day 2: City Heart and Views 🏙️</div>
+                
+                <div class="image-gallery">
+                    <div class="image-card">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1763640495/search_images/c4f2bf51bc2b61a9bb648aa11c8f27e78df05ce3.jpg" alt="Panfilov Park">
+                        <div class="image-caption">Panfilov Park & Cathedral</div>
+                    </div>
+                    <div class="image-card">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1763364276/search_images/f50c9bfa0537d1379ce3e0317c746e7960561206.jpg" alt="Green Bazaar">
+                        <div class="image-caption">Green Bazaar Market</div>
+                    </div>
+                </div>
+                
+                <h3>Itinerary</h3>
+                <div class="schedule">
+                    <div class="schedule-item">
+                        <span class="time">Morning</span>
+                        <span class="activity">Start early at Panfilov Park. Visit Zenkov Cathedral, Republic Square (2-3 hours)</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Late Morning</span>
+                        <span class="activity">Shared Yandex taxi to Green Bazaar. Lunch: plov, lagman or shashlik (₹300-500)</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Afternoon</span>
+                        <span class="activity">Kok-Tobe cable car round-trip (₹1,430). Explore, enjoy panoramic views. Stay 2-3 hours for sunset</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Evening</span>
+                        <span class="activity">Visit Abay National Opera House or relax at cafe. Dinner at local restaurant (₹400-600)</span>
+                    </div>
+                </div>
+                
+                <h3>Day 2 Expenses</h3>
+                <div class="expense-box">
+                    <div class="expense-item">
+                        <span>Accommodation (1 night)</span>
+                        <span><strong>₹1,000-1,250</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Meals (breakfast, lunch, dinner)</span>
+                        <span><strong>₹1,000-1,200</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Kok-Tobe cable car (round-trip)</span>
+                        <span><strong>₹1,430</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Taxis/Transport</span>
+                        <span><strong>₹300-400</strong></span>
+                    </div>
+                    <div class="expense-total">
+                        💰 Subtotal: ₹3,730-4,280
+                    </div>
+                </div>
+            </div>
+            
+            <div class="day-section">
+                <div class="day-title">Day 3: Mountains—Medeo and Shymbulak ⛰️</div>
+                
+                <h3>Itinerary</h3>
+                <div class="schedule">
+                    <div class="schedule-item">
+                        <span class="time">Morning</span>
+                        <span class="activity">Take bus #12 from central Almaty to Medeo (₹27-36). World's highest ice skating rink (45 mins)</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Late Morning</span>
+                        <span class="activity">Walk to Shymbulak ski resort. Cable car round-trip with passes (₹1,070)</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Afternoon</span>
+                        <span class="activity">Hike easy trails, explore base lodge, breathe mountain air. Return by 4-5 PM</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">Evening</span>
+                        <span class="activity">Return to accommodation, pack for 2-day Canyon + Lakes trip. Depart 8:30 PM for Saty</span>
+                    </div>
+                </div>
+                
+                <h3>Day 3 Expenses</h3>
+                <div class="expense-box">
+                    <div class="expense-item">
+                        <span>Accommodation (1 night)</span>
+                        <span><strong>₹1,000-1,250</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Bus #12 to Medeo (round-trip)</span>
+                        <span><strong>₹54-72</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Shymbulak ticket & cable car</span>
+                        <span><strong>₹1,070</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Meals (breakfast, lunch, snacks, dinner)</span>
+                        <span><strong>₹1,200-1,400</strong></span>
+                    </div>
+                    <div class="expense-total">
+                        💰 Subtotal: ₹3,324-3,792
+                    </div>
+                </div>
+            </div>
+            
+            <div class="day-section">
+                <div class="day-title">Day 4: Kolsai and Kaindy Lakes 💧</div>
+                
+                <div class="image-gallery">
+                    <div class="image-card">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1763640496/search_images/f50c9bfa0537d1379ce3e0317c746e7960561206.jpg" alt="Kolsai Lakes">
+                        <div class="image-caption">Beautiful Kolsai Lakes</div>
+                    </div>
+                </div>
+                
+                <h3>Schedule</h3>
+                <div class="schedule">
+                    <div class="schedule-item">
+                        <span class="time">02:30</span>
+                        <span class="activity">Arrival in Saty village</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">03:00</span>
+                        <span class="activity">Accommodation in guest houses with local residents</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">07:00</span>
+                        <span class="activity">Wake up</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">07:30</span>
+                        <span class="activity">Breakfast</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">08:00</span>
+                        <span class="activity">Departure to Kaindy Lake</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">09:00</span>
+                        <span class="activity">Arrival at Kaindy Lake, excursion</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">13:00</span>
+                        <span class="activity">Departure to village</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">13:30</span>
+                        <span class="activity">Lunch</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">14:00</span>
+                        <span class="activity">Departure to Kolsai Lake</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">15:00</span>
+                        <span class="activity">Arrival at Kolsai Lake, excursion, free time</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">19:00</span>
+                        <span class="activity">Collection and departure to village</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">19:30</span>
+                        <span class="activity">Dinner, rest in guest houses</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">21:30</span>
+                        <span class="activity">Evening program (games, guitar songs, campfire)</span>
+                    </div>
+                </div>
+                
+                <h3>Day 4 Expenses</h3>
+                <div class="expense-box">
+                    <div class="expense-item">
+                        <span>Tour (shared; includes transport & accommodation)</span>
+                        <span><strong>₹4,000-5,000</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Meals (breakfast, packed lunch, dinner)</span>
+                        <span><strong>₹800-1,000</strong></span>
+                    </div>
+                    <div class="expense-total">
+                        💰 Subtotal: ₹5,500
+                    </div>
+                </div>
+            </div>
+            
+            <div class="day-section">
+                <div class="day-title">Day 5: Charyn Canyon, Black Canyon & Depart 🏜️</div>
+                
+                <div class="image-gallery">
+                    <div class="image-card">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1768982766/search_images/af16c8d8dc0182e3176a39ac903a5d5ad31c269f.jpg" alt="Charyn Canyon">
+                        <div class="image-caption">Stunning Charyn Canyon</div>
+                    </div>
+                    <div class="image-card">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1768982766/search_images/dd11c05dcc50ccfcfa9b2302cf72b4ae6efbc6c9.jpg" alt="Valley of Castles">
+                        <div class="image-caption">Valley of Castles</div>
+                    </div>
+                </div>
+                
+                <h3>Schedule</h3>
+                <div class="schedule">
+                    <div class="schedule-item">
+                        <span class="time">09:00</span>
+                        <span class="activity">Early morning departure</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">09:30</span>
+                        <span class="activity">Breakfast</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">10:00</span>
+                        <span class="activity">Departure to Black Canyon</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">11:30</span>
+                        <span class="activity">Arrival at Black Canyon</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">12:00</span>
+                        <span class="activity">Departure to Lunar Canyon</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">12:30</span>
+                        <span class="activity">Arrival at Moon Canyon</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">13:30</span>
+                        <span class="activity">Arrival at Charyn Canyon, tour of Valley of Castles</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">16:30</span>
+                        <span class="activity">Ascent to panorama point</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">17:00</span>
+                        <span class="activity">Departure to Almaty</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="time">21:00</span>
+                        <span class="activity">Arrival in Almaty</span>
+                    </div>
+                </div>
+                
+                <div class="warning">
+                    ⏰ <strong>Note:</strong> Arrival time is approximate and depends on traffic and group punctuality.
+                </div>
+                
+                <h3>Departure Options</h3>
+                <p>If your flight departs in the evening, head straight to the airport from the tour. If your flight is the next morning, have a final dinner exploring a restaurant you missed (₹500-700), then rest overnight.</p>
+                
+                <h3>Day 5 Expenses</h3>
+                <div class="expense-box">
+                    <div class="expense-item">
+                        <span>Accommodation (1 night, if staying)</span>
+                        <span><strong>₹1,000-1,250</strong></span>
+                    </div>
+                    <div class="expense-item">
+                        <span>Airport transfer</span>
+                        <span><strong>₹300-400</strong></span>
+                    </div>
+                    <div class="expense-total">
+                        💰 Subtotal: ₹1,300-1,650
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="expenses">
+            <h2><span class="emoji">💳</span>Total Trip Expenses Summary</h2>
+            
+            <h3>Breakdown by Category</h3>
+            <div class="budget-summary">
+                <div class="budget-card">
+                    <div class="budget-label">Accommodation (4 nights)</div>
+                    <div class="budget-amount">₹4,000-5,000</div>
+                </div>
+                <div class="budget-card">
+                    <div class="budget-label">Taxis & Local Transport</div>
+                    <div class="budget-amount">₹2,000-3,000</div>
+                </div>
+                <div class="budget-card">
+                    <div class="budget-label">Day Trips (2 days)</div>
+                    <div class="budget-amount">₹3,930-4,820</div>
+                </div>
+                <div class="budget-card">
+                    <div class="budget-label">Mountain Activities</div>
+                    <div class="budget-amount">₹1,070</div>
+                </div>
+                <div class="budget-card">
+                    <div class="budget-label">Meals (5 Days)</div>
+                    <div class="budget-amount">₹4,000-5,000</div>
+                </div>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 12px; text-align: center; margin: 30px 0; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);">
+                <div style="font-size: 0.9em; opacity: 0.9; margin-bottom: 10px;">TOTAL PER PERSON</div>
+                <div style="font-size: 3em; font-weight: bold; margin-bottom: 10px;">₹18,000-20,890</div>
+                <div style="font-size: 0.85em; opacity: 0.95;">(Flights from Delhi are separate - starting ₹13,000 one-way)</div>
+            </div>
+            
+            <h3>Cost Notes</h3>
+            <ul>
+                <li>Budget assumes hostels or budget Airbnbs at ₹800-1,250 per night</li>
+                <li>Mid-range hotels (Ramada, Mercure) cost ₹3,000-5,000 per night but not necessary</li>
+                <li>Group sharing via Yandex significantly reduces taxi costs</li>
+                <li>Bus #12 to Medeo is the cheapest option (₹27-36 per trip)</li>
+                <li>Day trip costs include shared group tours</li>
+                <li>Meal costs assume local bazaars, street stalls, and casual eateries</li>
+                <li>Add 10% (₹1,500-1,900) for miscellaneous expenses and unexpected costs</li>
+            </ul>
+        </section>
+        
+        <section id="getting-around">
+            <h2><span class="emoji">🚕</span>Getting Around & Apps</h2>
+            
+            <h3>Primary Apps & Transport</h3>
+            <div class="tip">
+                📱 <strong>Download Yandex Go app before arrival.</strong> It offers ride-sharing with reliable service and English language support. Rides within the city typically cost 500-1,500 KZT (₹90-270 INR).
+            </div>
+            
+            <ul>
+                <li>🚌 <strong>Buses</strong> are cheap and reliable. Carry cash for the bus.</li>
+                <li>🚶 <strong>Walking</strong> is often pleasant in central areas near Panfilov Park and Arbat Street.</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2><span class="emoji">📞</span>Communication</h2>
+            
+            <h3>Local SIM Cards</h3>
+            <p>Purchase a local SIM card at the airport from providers like:</p>
+            <ul>
+                <li>📡 Beeline</li>
+                <li>📡 Kcell</li>
+                <li>📡 Aktiv Telecom</li>
+            </ul>
+            <p><strong>Cost:</strong> ₹200-500 for 5-10 GB data and calls</p>
+            
+            <div class="highlight">
+                💡 WiFi is available at most hotels, cafes, and malls.
+            </div>
+        </section>
+        
+        <section id="food-dining">
+            <h2><span class="emoji">🍽️</span>Food and Dining</h2>
+            
+            <h3>Must-Try Kazakh Dishes</h3>
+            <ul>
+                <li>🍚 <strong>Plov</strong> - Rice pilaf</li>
+                <li>🍜 <strong>Lagman</strong> - Noodle soup</li>
+                <li>🍖 <strong>Shashlik</strong> - Kebabs</li>
+                <li>🍞 <strong>Baursak</strong> - Fried dough</li>
+                <li>🥛 <strong>Kumis</strong> - Fermented milk</li>
+            </ul>
+            
+            <h3>Vegetarian Options</h3>
+            <ul>
+                <li>🥗 Salads</li>
+                <li>🍞 Fresh bread</li>
+                <li>🍎 Fresh fruit from bazaars</li>
+                <li>🍚 Vegetarian plov</li>
+            </ul>
+            
+            <h3>Recommended Restaurants</h3>
+            <ul>
+                <li>🏪 <strong>Tyubeteika</strong> - Kazakh cuisine, affordable</li>
+                <li>🏪 <strong>Navat</strong> - Local favorites</li>
+                <li>🏪 <strong>Craft Kitchen & Bar</strong> - Fusion, higher-end</li>
+                <li>🏪 <strong>Cafes near Panfilov Park</strong> - Casual, budget-friendly</li>
+            </ul>
+            
+            <h3>Indian Restaurants</h3>
+            <ul>
+                <li>🍛 Namaste India</li>
+                <li>🍛 Eastern Gate India Restaurant</li>
+                <li>🍛 Spice Mantra</li>
+            </ul>
+            
+            <div class="tip">
+                🎯 <strong>Pro Tip:</strong> Bazaar food is the safest and cheapest option (₹200-500 per meal). Experience authentic local flavors and support local vendors!
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="emoji">🛡️</span>Health and Safety</h2>
+            <p><strong>Almaty is very safe for tourists.</strong> Petty theft is rare if you use basic precautions (don't flash valuables). The city has excellent medical facilities and is very tourist-friendly.</p>
+            
+            <div class="highlight">
+                ✅ Use common sense, stay aware of your surroundings, and enjoy your time worry-free!
+            </div>
+        </section>
+        
+        <section>
+            <h2><span class="emoji">📆</span>Best Time to Visit</h2>
+            
+            <h3>October-April</h3>
+            <p>Clear skies, cooler weather, snow in mountains. <strong>Great for skiing at Shymbulak (December-February).</strong></p>
+            
+            <h3>May-September</h3>
+            <p>Warm, green landscapes, perfect for hiking and outdoor activities.</p>
+            
+            <div class="rating">★★★★★</div>
+            <p>January is ideal for winter sports enthusiasts!</p>
+        </section>
+        
+        <section>
+            <h2><span class="emoji">✨</span>Additional Notes</h2>
+            <ul>
+                <li>This itinerary is designed for a relaxed pace without rushing. Feel free to adjust based on personal interests.</li>
+                <li>For groups of 4-6, all costs scale down further due to shared transport and accommodations.</li>
+                <li><strong>Almaty is an underrated gem in Central Asia—authentic culture, stunning nature, and excellent value for travelers from India.</strong></li>
+                <li>Enjoy your trip! 🎉</li>
+            </ul>
+        </section>
+        
+        <footer>
+            <h2 style="color: white; margin-bottom: 20px;"><span class="emoji">📱</span>Connect With Me</h2>
+            <div class="footer-text">
+                <strong>Instagram:</strong> <span class="instagram">@nazirrdilshad</span>
+            </div>
+            <div class="footer-text">
+                Feel free to reach out for any doubts, questions, or if you'd like personalized recommendations for your Almaty trip.
+            </div>
+            <div class="footer-text">
+                I'm always happy to help fellow travelers plan their adventures!
+            </div>
+            <div class="footer-text" style="margin-top: 20px; font-size: 1.3em;">
+                ✈️ <strong>Happy travels!</strong> ✈️
+            </div>
+        </footer>
+    </div>
+    <script>
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll(".toc-item");
+
+    window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 150) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+    });
+    </script>
+
+</body>
+</html>
